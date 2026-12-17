@@ -29,5 +29,5 @@ Recently merged:
 - [elixir-ecto/ecto_sql#766](https://github.com/elixir-ecto/ecto_sql/pull/766): Fix repo explain example for update_all
 - [spatie/icalendar-generator#184](https://github.com/spatie/icalendar-generator/pull/184): Fix README examples that fail to run
 
-<sub>Updated 2026-12-17 15:13 UTC</sub>
+<sub>Updated 2026-12-17 15:14 UTC</sub>
 <!-- oss:end -->
