@@ -4,7 +4,7 @@ import os
 import re
 import urllib.request
 from collections import Counter
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 USER = "abdullahjdev"
 START, END = "<!-- oss:start -->", "<!-- oss:end -->"
@@ -32,23 +32,29 @@ def main():
             break
         page += 1
 
-    merged = [i for i in items if i["pull_request"].get("merged_at")]
+    year_ago = (datetime.now(timezone.utc) - timedelta(days=365)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    merged = [i for i in items if (i["pull_request"].get("merged_at") or "") >= year_ago]
     repo = lambda i: i["repository_url"].split("/repos/")[1]
     projects = Counter(repo(i) for i in merged)
+    in_review = sum(i["state"] == "open" for i in items)
     latest = sorted(merged, key=lambda i: i["pull_request"]["merged_at"], reverse=True)[:5]
+    proof = f"https://github.com/pulls?q=is%3Apr+author%3A{USER}+is%3Amerged+-user%3A{USER}"
 
     lines = [
         START,
-        f"**{len(merged)}** pull requests merged into **{len(projects)}** projects"
-        f" · {sum(i['state'] == 'open' for i in items)} in review",
+        f"**[{len(merged)} pull requests merged]({proof}) into {len(projects)} open-source projects"
+        f" I don't own, in the last 12 months.** {in_review} more are in review.",
         "",
-        "Recently merged:",
+        "**Contributed to:** "
+        + " · ".join(f"[{name}](https://github.com/{name})" for name, _ in projects.most_common(14)),
+        "",
+        "**Recently merged**",
         "",
     ]
     lines += [f"- [{repo(i)}#{i['number']}]({i['html_url']}): {i['title']}" for i in latest]
     lines += [
         "",
-        f"<sub>Updated {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC</sub>",
+        f"<sub>Updated automatically from the GitHub API · {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC</sub>",
         END,
     ]
     block = "\n".join(lines)
