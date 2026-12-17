@@ -1,0 +1,42 @@
+name: Update open source stats
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+    - cron: "43 10 * * *"
+    - cron: "29 16 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Decide whether to run
+        id: gate
+        run: |
+          # The first run of the day always updates; the later two run about half the time.
+          today=$(date -u +%F)
+          last=$(git log -1 --format=%cd --date=format:%F -- README.md)
+          if [ "$last" != "$today" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ $((RANDOM % 2)) -eq 0 ]; then
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Refresh README
+        if: steps.gate.outputs.go == 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_stats.py
+
+      - name: Commit
+        if: steps.gate.outputs.go == 'true'
+        run: |
+          git config user.name "Muhammad Abdullah"
+          git config user.email "295596204+abdullahjdev@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "Update open source stats"
+          git push
