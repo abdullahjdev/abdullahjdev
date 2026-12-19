@@ -3,19 +3,19 @@
 ### Open source
 
 <!-- oss:start -->
-**[68 pull requests merged](https://github.com/pulls?q=is%3Apr+author%3Aabdullahjdev+is%3Amerged+-user%3Aabdullahjdev) into 28 open-source projects I don't own, in the last 12 months.** 47 more are in review.
+**[92 pull requests merged](https://github.com/pulls?q=is%3Apr+author%3Aabdullahjdev+is%3Amerged+-user%3Aabdullahjdev) into 43 open-source projects I don't own, in the last 12 months.** 42 more are in review.
 
-**Contributed to:** [php/doc-en](https://github.com/php/doc-en) · [tauri-apps/plugins-workspace](https://github.com/tauri-apps/plugins-workspace) · [rails/rails](https://github.com/rails/rails) · [tauri-apps/tauri-docs](https://github.com/tauri-apps/tauri-docs) · [thephpleague/commonmark](https://github.com/thephpleague/commonmark) · [thephpleague/period](https://github.com/thephpleague/period) · [thephpleague/csv](https://github.com/thephpleague/csv) · [elixir-ecto/ecto](https://github.com/elixir-ecto/ecto) · [cakephp/cakephp](https://github.com/cakephp/cakephp) · [thephpleague/uri-src](https://github.com/thephpleague/uri-src) · [elixir-mint/hpax](https://github.com/elixir-mint/hpax) · [symfony/symfony-docs](https://github.com/symfony/symfony-docs) · [dashbitco/nimble_parsec](https://github.com/dashbitco/nimble_parsec) · [PHPOffice/PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet)
+**Contributed to:** [php/doc-en](https://github.com/php/doc-en) · [rails/rails](https://github.com/rails/rails) · [tauri-apps/plugins-workspace](https://github.com/tauri-apps/plugins-workspace) · [cakephp/cakephp](https://github.com/cakephp/cakephp) · [tauri-apps/tauri-docs](https://github.com/tauri-apps/tauri-docs) · [thephpleague/commonmark](https://github.com/thephpleague/commonmark) · [thephpleague/period](https://github.com/thephpleague/period) · [thephpleague/csv](https://github.com/thephpleague/csv) · [cakephp/docs](https://github.com/cakephp/docs) · [encode/django-rest-framework](https://github.com/encode/django-rest-framework) · [symfony/symfony-docs](https://github.com/symfony/symfony-docs) · [elixir-ecto/ecto](https://github.com/elixir-ecto/ecto) · [thephpleague/uri-src](https://github.com/thephpleague/uri-src) · [spatie/dns](https://github.com/spatie/dns)
 
 **Recently merged**
 
-- [elixir-mint/hpax#40](https://github.com/elixir-mint/hpax/pull/40): Fix the decode result and dependency version in the README
-- [symfony/symfony-docs#23705](https://github.com/symfony/symfony-docs/pull/23705): [String] Fix the match() and replaceMatches() examples
-- [dashbitco/nimble_parsec#161](https://github.com/dashbitco/nimble_parsec/pull/161): Fix results in documentation examples
-- [php/doc-en#6416](https://github.com/php/doc-en/pull/6416): Say that array and object keys throw a TypeError
-- [php/doc-en#6417](https://github.com/php/doc-en/pull/6417): Fix the property order in the get_mangled_object_vars() example output
+- [rails/rails#60677](https://github.com/rails/rails/pull/60677): Fix the acts_like? example in the core extensions guide [ci skip]
+- [cakephp/docs#8408](https://github.com/cakephp/docs/pull/8408): Fix the namespace and child examples in the Xml docs
+- [cakephp/cakephp#19988](https://github.com/cakephp/cakephp/pull/19988): Fix the examples in the Database and Datasource READMEs
+- [cakephp/cakephp#19987](https://github.com/cakephp/cakephp/pull/19987): Fix the examples in the Cache and Form READMEs
+- [encode/django-rest-framework#10152](https://github.com/encode/django-rest-framework/pull/10152): Update example output in the source='*' custom field docs
 
-<sub>Updated automatically from the GitHub API · 2026-12-18 09:47 UTC</sub>
+<sub>Updated automatically from the GitHub API · 2026-12-19 09:23 UTC</sub>
 <!-- oss:end -->
 
 I rely on open-source software for everything I ship, so I send fixes back to the projects I use. Most of my contributions correct documentation and examples that no longer match the code: output that changed, APIs that were removed, snippets that don't run. I run each example against the project's current source before I open a pull request, and I include the output so the fix is quick to review.
