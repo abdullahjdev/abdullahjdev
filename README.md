@@ -3,19 +3,19 @@
 ### Open source
 
 <!-- oss:start -->
-**[117 pull requests merged](https://github.com/pulls?q=is%3Apr+author%3Aabdullahjdev+is%3Amerged+-user%3Aabdullahjdev) into 55 open-source projects I don't own, in the last 12 months.** 25 more are in review.
+**[119 pull requests merged](https://github.com/pulls?q=is%3Apr+author%3Aabdullahjdev+is%3Amerged+-user%3Aabdullahjdev) into 56 open-source projects I don't own, in the last 12 months.** 23 more are in review.
 
-**Contributed to:** [php/doc-en](https://github.com/php/doc-en) · [cakephp/docs](https://github.com/cakephp/docs) · [cakephp/cakephp](https://github.com/cakephp/cakephp) · [rails/rails](https://github.com/rails/rails) · [tauri-apps/plugins-workspace](https://github.com/tauri-apps/plugins-workspace) · [tauri-apps/tauri-docs](https://github.com/tauri-apps/tauri-docs) · [ruby/ruby](https://github.com/ruby/ruby) · [thephpleague/commonmark](https://github.com/thephpleague/commonmark) · [thephpleague/period](https://github.com/thephpleague/period) · [thephpleague/csv](https://github.com/thephpleague/csv) · [cakephp/chronos](https://github.com/cakephp/chronos) · [ruby/csv](https://github.com/ruby/csv) · [twigphp/Twig](https://github.com/twigphp/Twig) · [encode/django-rest-framework](https://github.com/encode/django-rest-framework)
+**Contributed to:** [php/doc-en](https://github.com/php/doc-en) · [cakephp/docs](https://github.com/cakephp/docs) · [cakephp/cakephp](https://github.com/cakephp/cakephp) · [rails/rails](https://github.com/rails/rails) · [tauri-apps/plugins-workspace](https://github.com/tauri-apps/plugins-workspace) · [tauri-apps/tauri-docs](https://github.com/tauri-apps/tauri-docs) · [ruby/ruby](https://github.com/ruby/ruby) · [thephpleague/commonmark](https://github.com/thephpleague/commonmark) · [thephpleague/period](https://github.com/thephpleague/period) · [thephpleague/csv](https://github.com/thephpleague/csv) · [crystal-lang/crystal-book](https://github.com/crystal-lang/crystal-book) · [cakephp/chronos](https://github.com/cakephp/chronos) · [ruby/csv](https://github.com/ruby/csv) · [twigphp/Twig](https://github.com/twigphp/Twig)
 
 **Recently merged**
 
+- [chartjs/Chart.js#12652](https://github.com/chartjs/Chart.js/pull/12652): docs: fix links to the API page in the animations docs
+- [crystal-lang/crystal-book#1006](https://github.com/crystal-lang/crystal-book/pull/1006): Fix remaining self-closing raw HTML ids in operators
 - [spatie/laravel-health#343](https://github.com/spatie/laravel-health/pull/343): Fix the config key and model name in the result store docs
 - [spatie/laravel-package-tools#192](https://github.com/spatie/laravel-package-tools/pull/192): Fix the InstallCommand examples in the README
 - [spatie/laravel-prometheus#88](https://github.com/spatie/laravel-prometheus/pull/88): Fix the urlName example in the docs
-- [spatie/laravel-collection-macros#263](https://github.com/spatie/laravel-collection-macros/pull/263): Fix the insert examples in the README
-- [spatie/image#341](https://github.com/spatie/image/pull/341): Fix the fit example in the resizing docs
 
-<sub>Updated automatically from the GitHub API · 2026-12-21 10:48 UTC</sub>
+<sub>Updated automatically from the GitHub API · 2026-12-21 23:10 UTC</sub>
 <!-- oss:end -->
 
 I rely on open-source software for everything I ship, so I send fixes back to the projects I use. Most of my contributions correct documentation and examples that no longer match the code: output that changed, APIs that were removed, snippets that don't run. I run each example against the project's current source before I open a pull request, and I include the output so the fix is quick to review.
