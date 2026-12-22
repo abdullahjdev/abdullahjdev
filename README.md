@@ -15,7 +15,7 @@
 - [spatie/laravel-package-tools#192](https://github.com/spatie/laravel-package-tools/pull/192): Fix the InstallCommand examples in the README
 - [spatie/laravel-prometheus#88](https://github.com/spatie/laravel-prometheus/pull/88): Fix the urlName example in the docs
 
-<sub>Updated automatically from the GitHub API · 2026-12-21 23:10 UTC</sub>
+<sub>Updated automatically from the GitHub API · 2026-12-22 10:26 UTC</sub>
 <!-- oss:end -->
 
 I rely on open-source software for everything I ship, so I send fixes back to the projects I use. Most of my contributions correct documentation and examples that no longer match the code: output that changed, APIs that were removed, snippets that don't run. I run each example against the project's current source before I open a pull request, and I include the output so the fix is quick to review.
