@@ -5,7 +5,7 @@
 <!-- oss:start -->
 **[124 pull requests merged](https://github.com/pulls?q=is%3Apr+author%3Aabdullahjdev+is%3Amerged+-user%3Aabdullahjdev) into 60 open-source projects I don't own, in the last 12 months.** 18 more are in review.
 
-**Contributed to:** [php/doc-en](https://github.com/php/doc-en) · [cakephp/docs](https://github.com/cakephp/docs) · [cakephp/cakephp](https://github.com/cakephp/cakephp) · [rails/rails](https://github.com/rails/rails) · [tauri-apps/plugins-workspace](https://github.com/tauri-apps/plugins-workspace) · [tauri-apps/tauri-docs](https://github.com/tauri-apps/tauri-docs) · [ruby/ruby](https://github.com/ruby/ruby) · [thephpleague/commonmark](https://github.com/thephpleague/commonmark) · [thephpleague/period](https://github.com/thephpleague/period) · [thephpleague/csv](https://github.com/thephpleague/csv) · [crystal-lang/crystal-book](https://github.com/crystal-lang/crystal-book) · [cakephp/chronos](https://github.com/cakephp/chronos) · [ruby/csv](https://github.com/ruby/csv) · [twigphp/Twig](https://github.com/twigphp/Twig)
+**Contributed to:** [php/doc-en](https://github.com/php/doc-en) · [cakephp/docs](https://github.com/cakephp/docs) · [cakephp/cakephp](https://github.com/cakephp/cakephp) · [rails/rails](https://github.com/rails/rails) · [tauri-apps/plugins-workspace](https://github.com/tauri-apps/plugins-workspace) · [tauri-apps/tauri-docs](https://github.com/tauri-apps/tauri-docs) · [thephpleague/commonmark](https://github.com/thephpleague/commonmark) · [ruby/ruby](https://github.com/ruby/ruby) · [thephpleague/period](https://github.com/thephpleague/period) · [thephpleague/csv](https://github.com/thephpleague/csv) · [crystal-lang/crystal-book](https://github.com/crystal-lang/crystal-book) · [cakephp/chronos](https://github.com/cakephp/chronos) · [ruby/csv](https://github.com/ruby/csv) · [twigphp/Twig](https://github.com/twigphp/Twig)
 
 **Recently merged**
 
@@ -15,7 +15,7 @@
 - [ruby/strscan#242](https://github.com/ruby/strscan/pull/242): [DOC] Make put_match_values print the output shown in the examples
 - [immerjs/immer#1426](https://github.com/immerjs/immer/pull/1426): docs: fix the concat example in the array methods docs
 
-<sub>Updated automatically from the GitHub API · 2026-12-31 11:13 UTC</sub>
+<sub>Updated automatically from the GitHub API · 2026-12-31 18:12 UTC</sub>
 <!-- oss:end -->
 
 I rely on open-source software for everything I ship, so I send fixes back to the projects I use. Most of my contributions correct documentation and examples that no longer match the code: output that changed, APIs that were removed, snippets that don't run. I run each example against the project's current source before I open a pull request, and I include the output so the fix is quick to review.
