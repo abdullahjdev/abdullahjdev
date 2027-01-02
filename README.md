@@ -15,7 +15,7 @@
 - [ruby/strscan#242](https://github.com/ruby/strscan/pull/242): [DOC] Make put_match_values print the output shown in the examples
 - [immerjs/immer#1426](https://github.com/immerjs/immer/pull/1426): docs: fix the concat example in the array methods docs
 
-<sub>Updated automatically from the GitHub API · 2027-01-02 17:06 UTC</sub>
+<sub>Updated automatically from the GitHub API · 2027-01-02 20:57 UTC</sub>
 <!-- oss:end -->
 
 I rely on open-source software for everything I ship, so I send fixes back to the projects I use. Most of my contributions correct documentation and examples that no longer match the code: output that changed, APIs that were removed, snippets that don't run. I run each example against the project's current source before I open a pull request, and I include the output so the fix is quick to review.
